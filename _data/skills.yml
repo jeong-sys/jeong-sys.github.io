@@ -19,8 +19,6 @@
       icon: "https://cdn.simpleicons.org/springboot"
     - name: "Spring"
       icon: "https://cdn.simpleicons.org/spring"
-    - name: "Python"
-      icon: "https://cdn.simpleicons.org/python"
 
 - category: "Database"
   items:

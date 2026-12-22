@@ -1,8 +1,8 @@
 name: "허유정"
 avatar: "/assets/images/aboutMe.jpeg" # 예: /assets/images/avatar.jpg — 비워두면 빈 사진 박스 표시
-role: "Cloud Engineer"
+role: "Backend Developer · Cloud 지향"
 tagline: "AWS · Docker · Linux · CI/CD · Java"
-summary: "질문을 두려워 하지 않는 개발자\n 배포한 뒤까지 책임지는 엔지니어를 지향합니다."
+summary: "질문을 두려워하지 않는 개발자\n 배포한 뒤까지 책임지는 엔지니어를 지향합니다."
 email: "rosee1234553@gmail.com"
 github: "https://github.com/jeong-sys"
 linkedin: ""

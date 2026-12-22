@@ -9,7 +9,7 @@ highlights:
   - "만료 게시글 매일 자정 자동 처리"
   - "외부 API로 헌혈의 집 조회 연동"
 type: "personal"
-order: 4
+order: 5
 ---
 
 ## 개요

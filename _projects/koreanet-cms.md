@@ -16,12 +16,12 @@ order: 1
 
 코리아넷·코리아넷 CMS 의 운영·개발을 담당하며,
 **요구사항 분석 → DB 설계 → 개발 → 테스트 → 운영 반영**의 전 주기를 주도적으로 수행했습니다.
-Java 1.7, Spring MVC + JSP, Tomcat 7, CUBRID 기반의 레거시 환경에서
+Java 1.7, Spring MVC + JSP, JBoss(운영)·Tomcat 7(개발), CUBRID 기반의 레거시 환경에서
 **신규 서비스 구축**과 **기존 로직의 구조·성능 개선**을 병행했습니다.
 
 ## 기술 스택
 
-`Java 1.7` `Spring MVC` `iBatis` `JSP` `jQuery/AJAX` `CUBRID` `Tomcat 7` `Maven` `SVN`
+`Java 1.7` `Spring MVC` `iBatis` `JSP` `jQuery/AJAX` `CUBRID` `JBoss(운영)` `Tomcat 7(개발)` `Maven` `SVN`
 
 ## 주요 기여
 

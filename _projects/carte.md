@@ -9,7 +9,7 @@ highlights:
   - "컨테이너 정지 시 남은 자원 자동 정리"
   - "한국정보기술학회 학술대회 논문 동상"
 type: "personal"
-order: 5
+order: 3
 ---
 
 ## 개요

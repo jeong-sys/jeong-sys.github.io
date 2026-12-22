@@ -9,7 +9,7 @@ highlights:
   - "GitHub Actions로 빌드·배포 자동화"
   - "S3 이미지 관리와 Toss 포인트 결제 구현"
 type: "personal"
-order: 3
+order: 4
 ---
 
 ## 개요
