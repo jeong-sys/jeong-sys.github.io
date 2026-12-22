@@ -336,11 +336,36 @@ main {
 /* ---------------------------------------------------------
    Projects — 섹션 전체가 하나의 박스, 카드가 그 안에 다시 박스로
 --------------------------------------------------------- */
+.project-group + .project-group {
+  margin-top: 3.5rem;
+}
+
+.project-group__head {
+  display: flex;
+  align-items: baseline;
+  gap: 0.9rem;
+  padding-bottom: 0.9rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.project-group__head h3 {
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.project-group__head span {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 1.5rem;
 }
+
+.project-grid--company { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.project-grid--team { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
 .project-card {
   display: flex;
@@ -358,13 +383,6 @@ main {
   border-color: var(--accent);
   transform: translateY(-3px);
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
-}
-
-.project-card__top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
 }
 
 .project-card__period {
@@ -396,18 +414,70 @@ main {
   background: rgba(255, 180, 84, 0.14);
 }
 
-.project-card h3 {
-  font-size: 1.3rem;
+.project-card__title {
+  margin: 0;
+  font-size: 1.25rem;
   font-weight: 700;
+  line-height: 1.4;
+  word-break: keep-all;
 }
+
+.project-card__role {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.project-card--company .project-card__role { color: #ffb454; }
+
+.project-card__highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--border);
+}
+
+.project-card__highlights li,
+.project-overview__highlights li {
+  position: relative;
+  padding-left: 1.1rem;
+  font-size: 0.93rem;
+  line-height: 1.6;
+  word-break: keep-all;
+}
+
+.project-card__highlights li::before,
+.project-overview__highlights li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.65em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.project-card--company .project-card__highlights li::before { background: #ffb454; }
+
+.project-card__foot {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  margin-top: auto;
+  padding-top: 0.75rem;
+}
+
+.project-card__foot .tag { font-size: 0.74rem; padding: 0.15rem 0.5rem; }
 
 .project-card__summary {
   color: var(--text-muted);
   font-size: 0.95rem;
+  word-break: keep-all;
 }
 
 .project-card__link {
-  margin-top: auto;
   font-family: var(--font-mono);
   font-size: 0.85rem;
   font-weight: 600;
@@ -615,15 +685,53 @@ main {
   margin: 0.5rem 0 1rem;
 }
 
-.project-detail__meta {
-  font-family: var(--font-mono);
+.project-detail__summary {
   color: var(--text-muted);
-  font-size: 0.95rem;
-  margin-bottom: 1.25rem;
+  margin-bottom: 1.75rem;
+  word-break: keep-all;
 }
 
-.project-detail__meta .dot {
-  margin: 0 0.5rem;
+.project-overview {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  margin-bottom: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-elevated);
+}
+
+.project-overview__facts,
+.project-overview__highlights {
+  margin: 0;
+  padding: 1.5rem;
+}
+
+.project-overview__facts {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.project-overview__highlights { border-left: 1px solid var(--border); }
+
+.project-overview dt,
+.project-overview__highlights p {
+  margin-bottom: 0.35rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.project-overview dd {
+  margin: 0;
+  font-size: 0.97rem;
+  font-weight: 600;
+}
+
+.project-overview__highlights ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
 }
 
 .project-detail__header .tag-list {
@@ -631,7 +739,6 @@ main {
 }
 
 .project-detail__body {
-  width: 1000px;
   min-width: 0;
   border-top: 1px solid var(--border);
   padding-top: 3rem;
@@ -886,13 +993,31 @@ main {
 /* ---------------------------------------------------------
    Responsive
 --------------------------------------------------------- */
+@media (max-width: 960px) {
+  .project-grid--team { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 @media (max-width: 720px) {
+  .project-grid--company,
+  .project-grid--team,
+  .project-overview {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .project-overview__highlights {
+    border-left: none;
+    border-top: 1px solid var(--border);
+  }
+
   .project-detail__body {
     max-width: 100%;
   }
 
-  .site-nav { padding: 1rem 1.25rem; }
-  .site-nav__links { gap: 1rem; }
+  .site-nav { padding: 1rem 1.25rem; gap: 1.25rem; }
+  .site-nav__brand { flex-shrink: 0; white-space: nowrap; }
+  .site-nav__links { gap: 1rem; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+  .site-nav__links::-webkit-scrollbar { display: none; }
+  .site-nav__links a { flex-shrink: 0; font-size: 0.92rem; }
   .site-nav__links .idx { display: none; }
 
   .container {

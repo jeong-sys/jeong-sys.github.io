@@ -1,0 +1,19 @@
+<a class="project-card project-card--{{ include.project.type }}" href="{{ include.project.url | relative_url }}">
+  <p class="project-card__period">{{ include.project.period }}</p>
+  <h4 class="project-card__title">{{ include.project.title }}</h4>
+  <p class="project-card__role">{{ include.project.role }}</p>
+  <p class="project-card__summary">{{ include.project.summary }}</p>
+  <ul class="project-card__highlights">
+    {% for h in include.project.highlights %}
+    <li>{{ h }}</li>
+    {% endfor %}
+  </ul>
+  <div class="project-card__foot">
+    <ul class="tag-list">
+      {% for tag in include.project.tags %}
+      <li class="tag">{{ tag }}</li>
+      {% endfor %}
+    </ul>
+    <span class="project-card__link">자세히 보기 &rarr;</span>
+  </div>
+</a>

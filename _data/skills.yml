@@ -1,3 +1,16 @@
+- category: "Cloud & Infra"
+  items:
+    - name: "Docker"
+      icon: "https://cdn.simpleicons.org/docker"
+    - name: "GitHub Actions"
+      icon: "https://cdn.simpleicons.org/githubactions"
+    - name: "AWS (EC2, S3, RDS)"
+      icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"
+    - name: "Linux"
+      icon: "https://cdn.simpleicons.org/linux"
+    - name: "Nginx"
+      icon: "https://cdn.simpleicons.org/nginx"
+
 - category: "Backend"
   items:
     - name: "Java"
@@ -11,20 +24,11 @@
 
 - category: "Database"
   items:
-    - name: "Cubrid"
+    - name: "CUBRID"
     - name: "MySQL"
       icon: "https://cdn.simpleicons.org/mysql"
     - name: "MariaDB"
       icon: "https://cdn.simpleicons.org/mariadb"
-
-- category: "Cloud & Infra"
-  items:
-    - name: "Docker"
-      icon: "https://cdn.simpleicons.org/docker"
-    - name: "GitHub Actions"
-      icon: "https://cdn.simpleicons.org/githubactions"
-    - name: "AWS (EC2, S3, RDS)"
-      icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"
 
 - category: "Tools"
   items:

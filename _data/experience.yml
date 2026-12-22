@@ -3,14 +3,17 @@
   company: "상상스토리(주)"
   role: "Backend Developer"
   highlights:
-    - "담당 업무 내용 추가 예정"
+    - "Java/Spring 기반 공공기관 웹 시스템 개발 및 유지보수"
+    - "요구사항 분석, DB 설계부터 테스트, 운영 반영, 반영 후 로그 확인까지 수행"
+    - "운영 쿼리 개선으로 실행시간 4초대 → 0.25초대 단축 (약 94%)"
+    - "10개 언어 사이트 방문 통계 수집 자동화"
 
 - period: "2024.10 - 2025.03"
   company: "프로그래머스"
   role: "클라우드 기반 백엔드 엔지니어링 2기"
   highlights:
     - "Spring Boot / AWS / Docker 기반 백엔드 실무 커리큘럼 이수"
-    - "8인 팀 프로젝트로 STUV 학습 관리 플랫폼을 기획부터 배포까지 진행"
+    - "8인 팀 프로젝트 STUV에서 배포 환경을 맡아 AWS EC2·Docker·Nginx 기반 Blue-Green 배포와 GitHub Actions 자동화 구축"
 
 - period: "2023.03 - 2025.02"
   company: "DSC공유대학"

@@ -142,6 +142,9 @@
             toggle();
           }
         });
+
+        // 첫 항목은 펼친 상태로 시작
+        if (item === items[0]) toggle();
       });
     }
   }
@@ -190,7 +193,7 @@
           }
         });
       },
-      { threshold: 0.15, rootMargin: "0px 0px -80px 0px" }
+      { threshold: 0, rootMargin: "0px 0px -80px 0px" }
     );
 
     revealEls.forEach(function (el) { revealObserver.observe(el); });

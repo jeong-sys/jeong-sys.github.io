@@ -1,24 +1,32 @@
 <section class="section section--projects reveal" id="projects">
   <div class="container">
     <p class="label">03 / PROJECTS</p>
-    <div class="project-grid">
-      {% assign projects = site.projects | sort: 'order' %}
-      {% for project in projects %}
-      <a class="project-card" href="{{ project.url | relative_url }}">
-        <div class="project-card__top">
-          <p class="project-card__period">{{ project.period }}</p>
-          <span class="badge badge--{{ project.type }}">{% if project.type == "company" %}실무{% else %}개인·팀{% endif %}</span>
-        </div>
-        <h3>{{ project.title }}</h3>
-        <p class="project-card__summary">{{ project.summary }}</p>
-        <ul class="tag-list">
-          {% for tag in project.tags %}
-          <li class="tag">{{ tag }}</li>
-          {% endfor %}
-        </ul>
-        <span class="project-card__link">자세히 보기 &rarr;</span>
-      </a>
-      {% endfor %}
+    {% assign projects = site.projects | sort: 'order' %}
+    {% assign company_projects = projects | where: 'type', 'company' %}
+    {% assign team_projects = projects | where: 'type', 'personal' %}
+
+    <div class="project-group">
+      <div class="project-group__head">
+        <h3>실무</h3>
+        <span>상상스토리(주)</span>
+      </div>
+      <div class="project-grid project-grid--company">
+        {% for project in company_projects %}
+        {% include project-card.html project=project %}
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="project-group">
+      <div class="project-group__head">
+        <h3>팀 프로젝트</h3>
+        <span>교육과정 · 캡스톤 디자인</span>
+      </div>
+      <div class="project-grid project-grid--team">
+        {% for project in team_projects %}
+        {% include project-card.html project=project %}
+        {% endfor %}
+      </div>
     </div>
   </div>
 </section>
