@@ -6,7 +6,7 @@ role: "컨테이너 엔진 개발 (2인 팀)"
 tags: ["Go", "Ubuntu", "Linux Namespace", "Cgroup"]
 highlights:
   - "Namespace·chroot·veth로 환경 격리"
-  - "컨테이너 정지 시 남은 자원 자동 정리"
+  - "정지 명령으로 마운트·네트워크 자원 일괄 정리"
   - "한국정보기술학회 학술대회 논문 동상"
 type: "personal"
 order: 3
